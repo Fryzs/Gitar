@@ -62,7 +62,7 @@
             leftToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { upToolStripMenuItem, downToolStripMenuItem, leftToolStripMenuItem1, rightToolStripMenuItem });
             leftToolStripMenuItem.Name = "leftToolStripMenuItem";
             leftToolStripMenuItem.Size = new Size(67, 20);
-            leftToolStripMenuItem.Text = "Posishon";
+            leftToolStripMenuItem.Text = "Position";
             // 
             // upToolStripMenuItem
             // 
@@ -183,7 +183,7 @@
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
             Name = "Form1";
-            Text = "Form1";
+            Text = "Gitar";
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
