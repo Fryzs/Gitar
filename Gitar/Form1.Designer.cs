@@ -56,7 +56,6 @@
             menuStrip1.Size = new Size(1602, 24);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
-            menuStrip1.ItemClicked += menuStrip1_ItemClicked;
             // 
             // leftToolStripMenuItem
             // 
@@ -64,7 +63,6 @@
             leftToolStripMenuItem.Name = "leftToolStripMenuItem";
             leftToolStripMenuItem.Size = new Size(67, 20);
             leftToolStripMenuItem.Text = "Posishon";
-            leftToolStripMenuItem.Click += leftToolStripMenuItem_Click;
             // 
             // upToolStripMenuItem
             // 
@@ -105,7 +103,6 @@
             sizeToolStripMenuItem.Name = "sizeToolStripMenuItem";
             sizeToolStripMenuItem.Size = new Size(39, 20);
             sizeToolStripMenuItem.Text = "Size";
-            sizeToolStripMenuItem.Click += sizeToolStripMenuItem_Click;
             // 
             // toolStripMenuItem2
             // 
@@ -187,7 +184,6 @@
             MainMenuStrip = menuStrip1;
             Name = "Form1";
             Text = "Form1";
-            Load += Form1_Load;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);
