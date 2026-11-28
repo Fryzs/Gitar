@@ -46,6 +46,7 @@ namespace Gitar
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
             DoubleBuffered = true;
             ResizeRedraw = true;
             _pluckTimer.Tick += PluckTimer_Tick;
